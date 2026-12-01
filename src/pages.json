@@ -614,6 +614,62 @@
           }
         },
         {
+          "path": "novel-reader/index",
+          "style": {
+            "navigationBarTitleText": "小说书架",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "novel-reader/import",
+          "style": {
+            "navigationBarTitleText": "导入小说",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "novel-reader/detail",
+          "style": {
+            "navigationBarTitleText": "小说详情",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "novel-reader/reader",
+          "style": {
+            "navigationBarTitleText": "小说阅读",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "novel-reader/catalog",
+          "style": {
+            "navigationBarTitleText": "章节目录",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "novel-reader/downloads",
+          "style": {
+            "navigationBarTitleText": "下载任务",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "novel-reader/settings",
+          "style": {
+            "navigationBarTitleText": "阅读设置",
+            "navigationStyle": "custom"
+          }
+        },
+        {
+          "path": "novel-reader/bookmarks",
+          "style": {
+            "navigationBarTitleText": "书签",
+            "navigationStyle": "custom"
+          }
+        },
+        {
           "path": "animal-sounds/index",
           "style": {
             "navigationBarTitleText": "动物叫声大全",

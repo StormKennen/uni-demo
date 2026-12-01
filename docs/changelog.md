@@ -1,5 +1,10 @@
 # Changelog
 
+- 2026-11-29 [novel-reader] 前端扩展为TXT/MD本地分章解析、IndexedDB/微信USER_DATA_PATH逐章离线缓存、账户scope隔离、测量分页阅读、字符偏移进度/书签、网络书源预览/后台任务和设备批量缓存UI。网络客户端位于小说工具域并通过http.ts；Apifox自动生成仍待同步，真机/GBK小程序性能未验收。
+
+- 2026-11-29 [novel-reader/engine] 新增纯算法文本引擎：TXT/Markdown 类型识别、UTF BOM 与 UTF-8/GBK/GB18030 解码、章节/段落分块、字符偏移/进度和 Markdown 安全文本清理；解码失败显式报错。
+- 2026-11-29 [novel-reader] 新增本地 TXT 小说书架与 HTTPS 直链 TXT 全文下载缓存；支持章节目录、上/下章、阅读进度、字号/行距与背景模式，并注册工具入口。网络导入受微信小程序下载域名白名单及本地存储容量限制。
+
 - 2026-11-26 [animal-sound-library] 播放器按音轨及签名重试销毁旧 AudioContext 并创建新上下文，结合会话/上下文代次校验隔离旧响应和迟到事件；暂停/停止态由播放器操作显式更新，新增旧上下文 stop/pause/ended/error/timeupdate 及同上下文恢复后的迟到 pause 事件回归测试。
 - 2026-11-26 [animal-sound-library] 第二轮同步真实素材状态：系统代理已在后端采集进程内生效并成功发现候选；H5 与 MP-Weixin 构建通过，`pnpm test:run` 通过 162 files/910 tests（Vitest 包含 .agents/worktrees 与 .pnpm-store 重复副本），源码树 Vitest 34 files/200 tests 且动物播放器单测 6/6 通过；type-check 因 memo/editor、calendar、OSS 等无关模块错误失败；真实媒体播放、Apifox 同步与真实 OSS/Mongo 仍未验收，P1 保持门禁关闭。
 - 2026-11-26 [animal-sound-library] 详情补充叫声释义免责声明：叫声含义随个体与情境变化，趣味标题不代表可靠或逐字翻译。

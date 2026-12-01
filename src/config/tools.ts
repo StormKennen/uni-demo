@@ -398,6 +398,16 @@ export const ALL_TOOLS: Record<string, ToolItem> = {
     workspace: 'entertainment',
     isNew: true,
   },
+  'novel-reader': {
+    name: '小说阅读器',
+    desc: '本地导入、全文缓存，随时继续阅读',
+    icon: 'font',
+    gradient: 'linear-gradient(135deg, #74604c 0%, #a5896b 100%)',
+    path: '/subPackages/tools/novel-reader/index',
+    workspace: 'entertainment',
+    requiresAuth: false,
+    isNew: true,
+  },
   'animal-sounds': {
     name: '动物叫声大全',
     desc: '听动物叫声，查看样本与来源许可',
